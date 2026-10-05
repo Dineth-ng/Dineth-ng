@@ -12,7 +12,7 @@
   - Programming: Java, JavaScript, Python, C
   - Web: React, HTML, CSS,
   - Mobile: React Native, Expo
-  - Cybersecurity: Kali Linux, Nmap, Wireshark
+  - Cybersecurity: Debian13, Nmap, Wireshark
   - Database: MySQL, Firebase
   - Version Control: Git & GitHub
 
