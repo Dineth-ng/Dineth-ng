@@ -1,34 +1,14 @@
- ## Hi there 👋
- I am an undergraduate student passionate about **Cybersecurity and Technology Innovation**. I enjoy learning new technologies, building useful projects, and continuously improving my technical skills.
- 
- I am , 
-  - Studying **Cybersecurity Engineering**
-  - Learning **Web & Mobile Application Development**
-  - Exploring **Ethical Hacking & Network Security**
-  - Building personal projects to improve real-world skills
+# Hi, I'm Dineth 👋
+Cyber Security undergraduate at SLIIT, focused on SOC and DevSecOps.
 
- ## 
- I Use for
-  - Programming: Java, JavaScript, Python, C
-  - Web: React, HTML, CSS,
-  - Mobile: React Native, Expo
-  - Cybersecurity: Debian13, Nmap, Wireshark
-  - Database: MySQL, Firebase
-  - Version Control: Git & GitHub
+## Featured work
+- [DevSecOps NodeGoat](https://github.com/Dineth-ng/DevSecOps-NodeGoat): vulnerability fixing, Docker hardening, CI security checks (team)
+- [Operation NightHawk](https://github.com/Dineth-ng/Operation_NightHawk-ctfD): Dockerised six-stage CTF lab (team)
 
- ## 
- To become a skilled **Cybersecurity Professional** while creating impactful solutions for real-world problems.
-<!--
-**Dineth-ng/Dineth-ng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tools
+Linux · Docker · Git · Nmap · Wireshark · Burp Suite · Semgrep · Trivy · Gitleaks · Python
 
-Here are some ideas to get you started:
+## Currently learning
+CCNA 200-301 · Log analysis and detection
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://dinethnethmika.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dineth-nethmika-88381a33a) · dineth.nethmika.tech@gmail.com
